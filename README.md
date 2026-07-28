@@ -81,7 +81,7 @@ Secure-Coding-Review/
 Clone the repository:
 
 ```bash
-git clone [https://github.com/yourusername/Secure-Coding-Review.git](https://github.com/Sreeram2611/-Secure-Coding-Review-.git)
+git clone https://github.com/Sreeram2611/-Secure-Coding-Review-.git
 ```
 
 Move into the project directory:
